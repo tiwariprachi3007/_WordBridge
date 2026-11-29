@@ -148,16 +148,16 @@ Start Word ──► BFS explores all one-letter neighbors ──► Finds short
 
 ## 📐 DSA Concepts
 
-| Concept | Module | Used For |
-|---|---|---|
-| **Sorted Dynamic Array** | Module 1 | Store and validate dictionary words in O(1) lookup by length bucket |
-| **Binary Search — O(log N)** | Module 1 | Validate if a submitted word exists in the dictionary |
-| **FIFO Queue + BFS** | Module 2 | Find the shortest word ladder (implicit graph traversal) |
-| **Hamming Distance** | Module 3 | Check that a move changes exactly one letter |
-| **Dual Stack (Undo/Redo)** | Module 3 | Track forward and backward move history |
-| **State Machine** | Module 3 | Manage game states (playing, won, replaying, etc.) |
-| **Doubly Linked List** | Module 4 | Navigate the solver replay path forward and backward |
-| **Quicksort** | C Module | Sort the dictionary in the C terminal implementation |
+| Concept | Used For |
+|---|---|
+| **Sorted Dynamic Array** | Store and validate dictionary words in O(1) lookup by length bucket |
+| **Binary Search — O(log N)** | Validate if a submitted word exists in the dictionary |
+| **FIFO Queue + BFS** | Find the shortest word ladder (implicit graph traversal) |
+| **Hamming Distance** | Check that a move changes exactly one letter |
+| **Dual Stack (Undo/Redo)** | Track forward and backward move history |
+| **State Machine** | Manage game states (playing, won, replaying, etc.) |
+| **Doubly Linked List** | Navigate the solver replay path forward and backward |
+| **Quicksort** | Sort the dictionary in the C terminal implementation |
 
 > The browser DSA engine is in [`gui/dsa-engine.js`](gui/dsa-engine.js).  
 > The C implementation is in [`src/`](src/) with headers in [`include/`](include/).
@@ -323,16 +323,10 @@ wordbridge/
 
 ---
 
-## 👥 Team
+## 👩‍💻 Author
 
-This project was built as a **DSA PBL (Project-Based Learning)** submission.
-
-| Member | Module | Responsibility |
-|---|---|---|
-| **Prachi Tiwari** | Module 1 | Sorted Array & O(log N) Binary Search — Dictionary validation |
-| **Priyanshu Bisht** | Module 2 | FIFO Queue & Implicit Graph BFS — Auto-Solver |
-| **Sumit Mehta** | Module 3 | Dual-Stack Undo/Redo, Hamming Metric & State Machine |
-| **Suraj Singh Bisht** | Module 4 | Doubly Linked List — Solver Replay Engine |
+**Prachi Tiwari**
+- GitHub: [@tiwariprachi3007](https://github.com/tiwariprachi3007)
 
 ---
 
