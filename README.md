@@ -1,294 +1,221 @@
 <div align="center">
 
-<h1>🌉 WordBridge</h1>
+# WordBridge
 
-<p><strong>A Word Ladder Puzzle Game & DSA Learning Project</strong></p>
+**A word ladder puzzle game that makes data structures and algorithms visible.**
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-v18%2B-green?logo=node.js" alt="Node.js">
-  <img src="https://img.shields.io/badge/Language-JavaScript%20%7C%20C99-blue" alt="Language">
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="Platform">
-  <img src="https://img.shields.io/badge/DSA-BFS%20%7C%20Binary%20Search%20%7C%20Stacks-orange" alt="DSA">
-  <img src="https://img.shields.io/badge/License-MIT-purple" alt="License">
-</p>
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES2020+-f7df1e?logo=javascript&logoColor=1f1f1f)](gui/)
+[![C99](https://img.shields.io/badge/C-99-a8b9cc?logo=c&logoColor=ffffff)](dsa-wordBridge-terminal/)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js&logoColor=ffffff)](https://nodejs.org/)
+[![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Terminal-6d6875)](#getting-started)
 
-<p>Transform a <strong>start word</strong> into a <strong>goal word</strong> by changing exactly one letter at a time.<br>Every intermediate word must exist in the dictionary.</p>
+Transform a start word into a goal word by changing exactly one letter at a time.  
+Every intermediate word must exist in the dictionary.
 
-<br>
-
-> **CAT → COT → DOT → DOG** — that's a word ladder!
-
-<br>
+**CAT -> COT -> DOT -> DOG**
 
 </div>
 
 ---
 
-## 📋 Table of Contents
+## Preview
 
-- [About the Project](#-about-the-project)
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Game Modes](#-game-modes)
-- [How to Play](#-how-to-play)
-- [Keyboard Shortcuts](#-keyboard-shortcuts)
-- [How the Solver Works](#-how-the-solver-works)
-- [DSA Concepts](#-dsa-concepts)
-- [Getting Started](#-getting-started)
-  - [Browser Game (GUI)](#browser-game-gui)
-  - [Terminal Game (C Console)](#terminal-game-c-console)
-- [Run Tests](#-run-tests)
-- [Project Structure](#-project-structure)
-- [Team](#-team)
+<div align="center">
 
----
+### Main Game
 
-## 🧠 About the Project
+<img src="screenshots/screenshot_main.jpg" alt="WordBridge main gameplay screen" width="90%">
 
-**WordBridge** is a full-featured word ladder puzzle game built as a **Data Structures & Algorithms (DSA) Project-Based Learning (PBL)** submission. It demonstrates core DSA concepts — Binary Search, BFS, Stacks, Doubly Linked Lists — through real, interactive gameplay.
+The warm, literary-themed interface for the interactive word ladder.
 
-The project ships in **two implementations**:
+### Campaign, Daily Challenge, and Progress
 
-| Implementation | Description |
-|---|---|
-| 🌐 **Browser GUI** | Interactive web game with campaign levels, Daily Challenge, stats, achievements, BFS solver, themes, accessibility & more |
-| 💻 **C Console** | Standalone terminal game demonstrating the core DSA engine in C99 with its own menus, solver, and benchmarks |
+<img src="screenshots/screenshot_levels.jpg" alt="WordBridge campaign levels dialog" width="49%">
+<img src="screenshots/screenshot_daily.jpg" alt="WordBridge daily challenge screen" width="49%">
+
+<img src="screenshots/screenshot_stats.jpg" alt="WordBridge progress and achievements dialog" width="49%">
+
+### Visual BFS Solver
+
+<img src="screenshots/screenshot_solver.jpg" alt="WordBridge BFS path explorer" width="90%">
+
+Explore the shortest ladder, step through each move, and inspect BFS search details.
+
+</div>
 
 ---
 
-## ✨ Features
+## About
 
-### Browser Game
-- 🎮 **53 Campaign Levels** — curated puzzles with progressive difficulty
-- 📅 **Daily Challenge** — a new puzzle every day with streak tracking
-- 🤖 **BFS Auto-Solver** — finds the shortest path and replays it step by step
-- 💡 **Hint System** — reveals the next optimal move
-- ↩️ **Undo / Redo** — full move history with keyboard shortcuts
-- 🏆 **Achievements** — unlock badges for milestones and streaks
-- 📊 **Stats Dashboard** — win rate, average moves, best time
-- 🎨 **Themes** — light and dark mode support
-- ♿ **Accessibility** — high contrast, reduced motion, sound toggle
-- ⌨️ **Full Keyboard Support** — play entirely without a mouse
+WordBridge is an educational word puzzle built by **Prachi Tiwari**. It combines a polished browser game with a standalone C99 terminal implementation, making the algorithms behind gameplay easy to understand and test.
 
-### C Console Game
-- ⚡ **Fast BFS Solver** — finds shortest word ladder in milliseconds
-- 📖 **100k+ word dictionary** — loaded from `data/dictionary.txt`
-- 🔬 **DSA Overview menu** — explains algorithms used in-game
-- 🧪 **Benchmarking mode** — measure algorithm performance
-- 💾 **Progress tracking** — saves campaign progress per session
+The project includes:
+
+- 53 progressively unlocked campaign puzzles
+- A date-based Daily Challenge
+- Random, challenge, and custom puzzles
+- A shortest-path BFS solver with replay controls
+- Undo and redo using two stacks
+- Progress, win statistics, streaks, and achievements
+- Light and high-contrast accessibility options
+- Separate browser and terminal implementations
 
 ---
 
-## 📸 Screenshots
-
-<p align="center">
-  <img src="screenshots/screenshot_main.jpg" alt="WordBridge main gameplay screen" width="49%">
-  <img src="screenshots/screenshot_levels.jpg" alt="WordBridge campaign levels screen" width="49%">
-</p>
-
-<p align="center"><em>Interactive gameplay and the 53-puzzle campaign</em></p>
-
-<p align="center">
-  <img src="screenshots/screenshot_daily.jpg" alt="WordBridge daily challenge screen" width="49%">
-  <img src="screenshots/screenshot_stats.jpg" alt="WordBridge statistics dashboard" width="49%">
-</p>
-
-<p align="center"><em>Daily challenges with streak tracking and personal stats</em></p>
-
-<p align="center">
-  <img src="screenshots/screenshot_solver.jpg" alt="WordBridge BFS solver and replay" width="80%">
-</p>
-
-<p align="center"><em>BFS solver showing the shortest ladder and exploration order</em></p>
-
----
-
-## 🎮 Game Modes
+## Play Modes
 
 | Mode | Description |
 |---|---|
-| **Campaign** | 53 curated levels, unlocked one at a time. Solve a level to unlock the next. |
-| **Daily** | One puzzle per day based on your local date. Builds a daily streak. |
-| **Challenges** | All 53 puzzles available freely to pick and replay. |
-| **Random** | A randomly generated puzzle each time — infinite replayability. |
-| **Custom** | Enter any two words and try to bridge them yourself. |
+| **Campaign** | Complete 53 curated levels to unlock the next puzzle. |
+| **Daily** | Solve one puzzle selected for the current local date. |
+| **Challenges** | Revisit and replay all curated challenges. |
+| **Random** | Generate a fresh puzzle at each start. |
+| **Custom** | Choose your own valid start and goal words. |
 
 ---
 
-## 🕹️ How to Play
+## Features
 
-1. You are given a **start word** and a **target word** of the same length.
-2. **Select a letter tile** (click it, or use `←` / `→` arrow keys).
-3. **Type a new letter** to replace it.
-4. Press **Enter** to submit the word.
-5. Keep making valid one-letter changes until you reach the target!
+### Browser Game
 
-> ✅ Each submitted word must exist in the dictionary  
-> ✅ Each step must change **exactly one** letter  
-> ❌ Submitting a non-word or changing multiple letters is rejected  
-> ⚠️ Reusing a word already in your ladder is allowed but warns you of a cycle  
+- Interactive letter tiles and an on-screen keyboard
+- Shortest-path hints and an animated BFS replay
+- Campaign progress, Daily streaks, achievements, and statistics
+- Full keyboard controls and dialog focus management
+- Reduced motion, high contrast, and sound preferences
+- Browser-only storage through `localStorage`
 
-**Use the action buttons for help:**
+### C Terminal Game
 
-| Button | What it does |
-|---|---|
-| 💡 **Hint** | Shows the next optimal move from the BFS solution |
-| ↩️ **Undo** | Reverses your last move |
-| ↪️ **Redo** | Reapplies an undone move |
-| 🤖 **Solver** | Auto-solves the puzzle and replays the shortest path |
+- Standalone C99 implementation
+- BFS shortest-path solver
+- Dictionary binary search and sorted dynamic array
+- Undo and redo game history
+- Algorithm overview and benchmark menus
+- Separate terminal progress storage
 
 ---
 
-## ⌨️ Keyboard Shortcuts
+## How to Play
+
+1. Start with the word shown as **START**.
+2. Select a letter tile.
+3. Change it to a letter that creates a valid dictionary word.
+4. Change exactly one letter per move.
+5. Reach the word shown as **GOAL**.
+
+Use **Hint** for the next optimal letter change. Use **Undo** and **Redo** to move through your ladder history. Open **BFS Path Explorer** to see the shortest solution and replay every step.
+
+### Keyboard Controls
 
 | Key | Action |
 |---|---|
-| `A` – `Z` | Change the selected letter tile |
+| `A-Z` | Change the selected letter |
 | `Enter` | Submit the current word |
-| `Backspace` | Revert the selected draft letter |
-| `←` / `→` | Move selection between letter tiles |
-| `Ctrl+Z` | Undo last move |
-| `Ctrl+Y` or `Ctrl+Shift+Z` | Redo |
-| `Esc` | Close the open dialog |
-
-> Dialogs trap keyboard focus while open and return it to the triggering control when closed — fully accessible.
+| `Backspace` | Restore the selected tile |
+| `Left` / `Right` | Move between letter tiles |
+| `Ctrl+Z` | Undo |
+| `Ctrl+Y` / `Ctrl+Shift+Z` | Redo |
+| `Escape` | Close the active dialog |
 
 ---
 
-## 🤖 How the Solver Works
+## Algorithms
 
-The **BFS Auto-Solver** is the heart of WordBridge:
+WordBridge turns the puzzle into an implicit graph:
 
-```
-Start Word ──► BFS explores all one-letter neighbors ──► Finds shortest path ──► Replays step by step
-```
+- Each dictionary word is a vertex.
+- Two words are connected when they differ by exactly one letter.
+- BFS finds the shortest valid word ladder.
+- Hamming distance verifies that a move changes one position.
+- A dual stack stores undo and redo history.
+- A doubly linked list navigates the replay path.
+- Binary search validates submitted dictionary words.
 
-1. The dictionary (`gui/dictionary-data.js`) is loaded into a **sorted array** indexed by word length.
-2. For each word, the solver generates **candidate neighbors** — all words differing by exactly one letter — using **Hamming distance** checks.
-3. **Breadth-First Search (BFS)** runs on this implicit graph to find the **shortest word ladder**.
-4. The resulting path is stored in a **doubly linked list** for forward/backward replay navigation.
-5. The BFS Exploration Panel shows each word's visit order and distance from the start (loads up to 200 entries at a time).
-
----
-
-## 📐 DSA Concepts
-
-| Concept | Used For |
+| Data Structure / Algorithm | Purpose |
 |---|---|
-| **Sorted Dynamic Array** | Store and validate dictionary words in O(1) lookup by length bucket |
-| **Binary Search — O(log N)** | Validate if a submitted word exists in the dictionary |
-| **FIFO Queue + BFS** | Find the shortest word ladder (implicit graph traversal) |
-| **Hamming Distance** | Check that a move changes exactly one letter |
-| **Dual Stack (Undo/Redo)** | Track forward and backward move history |
-| **State Machine** | Manage game states (playing, won, replaying, etc.) |
-| **Doubly Linked List** | Navigate the solver replay path forward and backward |
-| **Quicksort** | Sort the dictionary in the C terminal implementation |
+| BFS + FIFO queue | Find the shortest word ladder |
+| Binary search | Validate words in O(log n) time |
+| Hamming distance | Enforce one-letter moves |
+| Dual stacks | Support undo and redo |
+| Doubly linked list | Navigate solver replay forward and backward |
+| Sorted dynamic array | Organize browser dictionary words |
+| Quicksort | Sort the terminal dictionary |
 
-> The browser DSA engine is in [`gui/dsa-engine.js`](gui/dsa-engine.js).  
-> The C implementation is in [`src/`](src/) with headers in [`include/`](include/).
+The browser engine is implemented in [`gui/dsa-engine.js`](gui/dsa-engine.js). The terminal implementation is in [`dsa-wordBridge-terminal/src/`](dsa-wordBridge-terminal/src/) and [`include/`](include/).
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-### Browser Game (GUI)
+### Browser Game
 
-#### Requirements
-- [Node.js](https://nodejs.org/) (v18 or newer)
-- Any modern web browser (Chrome, Firefox, Edge, Safari)
+**Requirements:** Node.js 18+ and a modern browser.
 
-#### Run on Windows
+**Windows**
 
-Double-click **`run.bat`** — it starts the server and opens the game automatically.
+```powershell
+run.bat
+```
 
-Or run manually from the project folder:
+Or start it manually:
 
 ```powershell
 node server.js
 ```
 
-Then open **[http://localhost:3000](http://localhost:3000)** in your browser.
-
-#### Run on macOS / Linux
+**macOS / Linux**
 
 ```bash
 ./run_gui.sh
-# or
-node server.js
 ```
 
-Then open **[http://localhost:3000](http://localhost:3000)** in your browser.
+Then open [http://localhost:3000](http://localhost:3000). Stop the server with `Ctrl+C`.
 
-> Stop the server any time with **Ctrl+C**.
+You may also open `gui/index.html` directly, but the local server is recommended.
 
----
+### C Terminal Game
 
-### Terminal Game (C Console)
+**Requirements:** A C99 compiler and optional GNU Make.
 
-#### Requirements
-- A C99 compiler (GCC or Clang)
-- GNU Make *(optional)*
-
-#### Run on Windows
-
-Double-click **`run_terminal.bat`** — it compiles and launches the terminal game.
-
-Or compile manually:
+**Windows**
 
 ```powershell
-# Using Make (if installed)
+run_terminal.bat
+```
+
+Manual build:
+
+```powershell
 cd dsa-wordBridge-terminal
 mingw32-make
 .\wordbridge.exe
 ```
 
-```powershell
-# Using GCC directly (from project root)
-gcc -std=c99 -Wall -Wextra -O2 -Iinclude `
-    dsa-wordBridge-terminal/src/main.c `
-    dsa-wordBridge-terminal/src/dictionary.c `
-    dsa-wordBridge-terminal/src/solver.c `
-    dsa-wordBridge-terminal/src/game.c `
-    dsa-wordBridge-terminal/src/display.c `
-    -o dsa-wordBridge-terminal/wordbridge.exe
-cd dsa-wordBridge-terminal
-.\wordbridge.exe
-```
-
-#### Run on macOS / Linux
+**macOS / Linux**
 
 ```bash
 ./run_terminal.sh
-# or
-cd dsa-wordBridge-terminal
-make
-./wordbridge
 ```
-
-The C program loads its dictionary from `data/dictionary.txt` (with `data/sample_words.txt` as a fallback). Both files are included in the repository.
 
 ---
 
-## 🧪 Run Tests
+## Tests
 
-#### Browser DSA Engine Tests (Node.js)
-
-No npm packages needed — uses Node.js built-ins only:
+Browser DSA tests:
 
 ```powershell
 node --test tests/dsa-engine.test.cjs
 ```
 
-#### C Core Tests
-
-Covers BFS paths, queue order, and game undo/redo:
+C terminal tests:
 
 ```powershell
 cd dsa-wordBridge-terminal
 mingw32-make test
 ```
 
-On systems where GNU Make is available as `make`:
+On systems with `make`:
 
 ```bash
 cd dsa-wordBridge-terminal
@@ -297,84 +224,47 @@ make test
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
-```
-wordbridge/
-├── 📄 README.md                    # This file
-├── ⚙️  server.js                    # Zero-dependency local web server (Node.js)
-├── 🪟  run.bat                      # One-click launcher for Windows (GUI)
-├── 🪟  run_terminal.bat             # One-click terminal game launcher for Windows
-├── 🍎  run_gui.sh / run_gui.command # GUI launcher for macOS/Linux
-├── 🍎  run_terminal.sh/.command     # Terminal launcher for macOS/Linux
-│
-├── 📁 gui/                          # Browser game (HTML/CSS/JS)
-│   ├── index.html                   # Game UI and layout
-│   ├── style.css                    # Styling, themes, animations
-│   ├── app.js                       # Game controller & UI logic
-│   ├── dsa-engine.js                # Pure DSA engine (BFS, Binary Search, Stacks, DLL)
-│   ├── audio.js                     # Sound effects
-│   └── dictionary-data.js           # Full dictionary (~374 KB, pre-loaded)
-│
-├── 📁 src/                          # C source files
-│   ├── main.c                       # Entry point & menus
-│   ├── dictionary.c                 # Dictionary loading & binary search
-│   ├── solver.c                     # BFS solver
-│   ├── game.c                       # Game logic & undo/redo
-│   └── display.c                    # Terminal UI rendering
-│
-├── 📁 include/                      # C header files
-│   ├── common.h
-│   ├── dictionary.h
-│   ├── display.h
-│   ├── game.h
-│   └── solver.h
-│
-├── 📁 data/                         # Dictionary data files
-│   ├── dictionary.txt               # Full word list
-│   └── sample_words.txt             # Small fallback word list
-│
-├── 📁 dsa-wordBridge-terminal/      # Standalone C terminal version
-│   ├── src/                         # C sources (mirror of root src/)
-│   ├── data/                        # Dictionary files for C version
-│   ├── Makefile
-│   └── README.md
-│
-├── 📁 tests/                        # Test files
-│   └── dsa-engine.test.cjs          # Node.js DSA engine tests
-│
-└── 📁 screenshots/                  # README screenshots
+```text
+WordBridge/
+├── gui/
+│   ├── index.html
+│   ├── style.css
+│   ├── app.js
+│   ├── dsa-engine.js
+│   ├── audio.js
+│   └── dictionary-data.js
+├── src/
+├── include/
+├── dsa-wordBridge-terminal/
+├── data/
+├── tests/
+├── screenshots/
+├── server.js
+├── run.bat
+├── run_gui.sh
+└── run_terminal.bat
 ```
 
 ---
 
-## 👩‍💻 Author
+## Data and Privacy
 
-**Prachi Tiwari**
-- GitHub: [@tiwariprachi3007](https://github.com/tiwariprachi3007)
+WordBridge does not send game activity to an external server. Browser campaign progress, Daily streaks, statistics, achievements, and accessibility preferences are stored only in your browser's `localStorage`.
 
----
-
-## 💾 Saved Data & Privacy
-
-All game progress is stored in your **browser's `localStorage`** — nothing is sent to any server.
-
-| Data | Stored In |
-|---|---|
-| Campaign progress | `localStorage` |
-| Daily streak | `localStorage` |
-| Stats (wins, moves, time) | `localStorage` |
-| Achievements / badges | `localStorage` |
-| Accessibility preferences | `localStorage` |
-
-> Clearing site data or browser storage will reset all progress. Data is not synced between browsers or devices.
+Clearing site data removes those browser saves. Terminal and browser progress are separate.
 
 ---
 
 <div align="center">
 
-**Made with ❤️ as a DSA PBL Project**
+## Author
 
-🌉 *Build bridges, one letter at a time.*
+**Prachi Tiwari**
+
+[GitHub](https://github.com/tiwariprachi3007)
+
+**Build bridges, one letter at a time.**
 
 </div>
