@@ -28,6 +28,7 @@
 
 - [About the Project](#-about-the-project)
 - [Features](#-features)
+- [Screenshots](#-screenshots)
 - [Game Modes](#-game-modes)
 - [How to Play](#-how-to-play)
 - [Keyboard Shortcuts](#-keyboard-shortcuts)
@@ -75,6 +76,30 @@ The project ships in **two implementations**:
 - 🔬 **DSA Overview menu** — explains algorithms used in-game
 - 🧪 **Benchmarking mode** — measure algorithm performance
 - 💾 **Progress tracking** — saves campaign progress per session
+
+---
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/screenshot_main.jpg" alt="WordBridge main gameplay screen" width="49%">
+  <img src="screenshots/screenshot_levels.jpg" alt="WordBridge campaign levels screen" width="49%">
+</p>
+
+<p align="center"><em>Interactive gameplay and the 53-puzzle campaign</em></p>
+
+<p align="center">
+  <img src="screenshots/screenshot_daily.jpg" alt="WordBridge daily challenge screen" width="49%">
+  <img src="screenshots/screenshot_stats.jpg" alt="WordBridge statistics dashboard" width="49%">
+</p>
+
+<p align="center"><em>Daily challenges with streak tracking and personal stats</em></p>
+
+<p align="center">
+  <img src="screenshots/screenshot_solver.jpg" alt="WordBridge BFS solver and replay" width="80%">
+</p>
+
+<p align="center"><em>BFS solver showing the shortest ladder and exploration order</em></p>
 
 ---
 
